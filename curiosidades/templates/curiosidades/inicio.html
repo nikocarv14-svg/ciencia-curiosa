@@ -1,0 +1,45 @@
+{% extends 'curiosidades/base.html' %}
+
+{% block title %}Inicio - Ciencias Curiosas{% endblock %}
+
+{% block content %}
+<div class="p-5 mb-4 rounded-4 shadow border text-center">
+    
+    <div class="d-flex justify-content-center gap-2 mb-4">
+        <span class="badge bg-primary-subtle text-primary border border-primary-subtle px-3 py-2 rounded-pill">🧪 Química</span>
+        <span class="badge bg-info-subtle text-info-emphasis border border-info-subtle px-3 py-2 rounded-pill">🪐 Astronomía</span>
+        <span class="badge bg-success-subtle text-success-emphasis border border-success-subtle px-3 py-2 rounded-pill">🧬 Biología</span>
+    </div>
+
+    <h1 class="display-3 fw-bold text-dark mb-3">Portal de Ciencias Curiosas</h1>
+    
+    <p class="col-md-8 fs-4 mx-auto text-secondary mb-4">
+        Explora los datos científicos más insólitos del universo recopilados por nuestros investigadores.
+    </p>
+
+    <a class="btn btn-primary btn-lg px-4 py-3 fw-bold shadow-sm mb-5" href="/catalogo/" role="button">
+        Ver Catálogo de Datos
+    </a>
+
+    <div class="row g-3 text-start">
+        <div class="col-md-4">
+            <div class="p-3 bg-light rounded-3 border">
+                <h6 class="fw-bold text-primary mb-1">🔬 Datos Verificados</h6>
+                <p class="small text-muted mb-0">Información estructurada y cargada desde nuestra base de datos JSON.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-3 bg-light rounded-3 border">
+                <h6 class="fw-bold text-primary mb-1">⚡ Actualización Constante</h6>
+                <p class="small text-muted mb-0">Nuevos hallazgos añadidos por la comunidad educativa.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-3 bg-light rounded-3 border">
+                <h6 class="fw-bold text-primary mb-1">🌐 Libre Acceso</h6>
+                <p class="small text-muted mb-0">Disponible para estudiantes e investigadores.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

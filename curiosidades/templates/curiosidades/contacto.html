@@ -1,0 +1,38 @@
+{% extends 'curiosidades/base.html' %}
+
+{% block title %}Contacto - Ciencias Curiosas{% endblock %}
+
+{% block content %}
+<div class="bg-white p-4 rounded shadow-sm border max-w-lg mx-auto" style="max-width: 600px;">
+    <div class="text-center mb-4">
+        <div class="display-4 text-warning mb-2">
+            <i class="bi bi-cone-striped"></i> <!-- Icono de matraz cónico -->
+        </div>
+        <h2 class="fw-bold mb-1">Contáctanos</h2>
+        <p class="text-muted">¿Tienes alguna duda o un dato curioso que compartir?</p>
+    </div>
+    <form>
+        <div class="mb-3">
+            <label for="nombre" class="form-label">
+                <i class="bi bi-person me-1"></i> Nombre
+            </label>
+            <input type="text" class="form-control" id="nombre" placeholder="Tu nombre completo">
+        </div>
+        <div class="mb-3">
+            <label for="email" class="form-label">
+                <i class="bi bi-envelope me-1"></i> Correo Electrónico
+            </label>
+            <input type="email" class="form-control" id="email" placeholder="nombre@ejemplo.com">
+        </div>
+        <div class="mb-3">
+            <label for="mensaje" class="form-label">
+                <i class="bi bi-chat-left-dots me-1"></i> Mensaje
+            </label>
+            <textarea class="form-control" id="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..."></textarea>
+        </div>
+        <button type="button" class="btn btn-primary w-100">
+             Enviar Mensaje <i class="bi bi-send ms-2"></i>
+        </button>
+    </form>
+</div>
+{% endblock %}
